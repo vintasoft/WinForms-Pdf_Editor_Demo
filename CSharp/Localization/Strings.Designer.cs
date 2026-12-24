@@ -822,6 +822,15 @@ namespace PdfEditorDemo.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Txt.
+        /// </summary>
+        internal static string COMMONCODE_IMAGING_CODECS_TXT {
+            get {
+                return ResourceManager.GetString("COMMONCODE_IMAGING_CODECS_TXT", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to WMF Files|*.wmf.
         /// </summary>
         internal static string COMMONCODE_IMAGING_CODECS_WMF_FILESWMF {

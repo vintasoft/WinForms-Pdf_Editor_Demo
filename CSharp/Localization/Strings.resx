@@ -234,6 +234,9 @@
   <data name="COMMONCODE_IMAGING_CODECS_HTML" xml:space="preserve">
     <value>Html</value>
   </data>
+  <data name="COMMONCODE_IMAGING_CODECS_TXT" xml:space="preserve">
+    <value>Txt</value>
+  </data>
   <data name="COMMONCODE_IMAGING_CODECS_PPTX" xml:space="preserve">
     <value>Pptx</value>
   </data>
